@@ -61,6 +61,7 @@ The system follows a structured processing pipeline:
 ---
 
 ## 🧩 System Block Diagram
+![WhatsApp Image 2026-02-17 at 9 41 53 PM](https://github.com/user-attachments/assets/72610340-7c42-42fe-85a1-eb3b025f5cc6)
 
 ---
 
